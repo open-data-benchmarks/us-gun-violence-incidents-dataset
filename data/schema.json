@@ -1,0 +1,130 @@
+{
+  "repo": "us-gun-violence-incidents-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "gun-violence-data_01-2013_03-2018.parquet",
+      "rows": 239677,
+      "bytes": 28968050,
+      "columns": [
+        {
+          "column": "incident_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "city_or_county",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "address",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "n_killed",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "n_injured",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "incident_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "incident_url_fields_missing",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "congressional_district",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "gun_stolen",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "gun_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "incident_characteristics",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "latitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "location_description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "longitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "n_guns_involved",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "notes",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "participant_age",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "participant_age_group",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "participant_gender",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "participant_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "participant_relationship",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "participant_status",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "participant_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sources",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "state_house_district",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "state_senate_district",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
